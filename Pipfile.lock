@@ -270,11 +270,12 @@
         },
         "idna": {
             "hashes": [
-                "sha256:12f65c9b470abda6dc35cf8e63cc574b1c52b11df2c86030af0ac09b01b13ea9",
-                "sha256:946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3"
+                "sha256:048adeaf8c2d788c40fee287673ccaa74c24ffd8dcf09ffa555a2fbb59f10ac8",
+                "sha256:ca962446ea538f7092a95e057da437618e886f4d349216d2b1e294abfdb65fdc"
             ],
-            "markers": "python_version >= '3.6'",
-            "version": "==3.10"
+            "index": "pypi",
+            "markers": "python_version >= '3.8'",
+            "version": "==3.15"
         },
         "lxml": {
             "hashes": [
@@ -557,14 +558,6 @@
             "markers": "python_version >= '3.7' and python_version < '4'",
             "version": "==0.6.2"
         },
-        "six": {
-            "hashes": [
-                "sha256:1e61c37477a1626458e36f7b1d82aa5c9b094fa4802892072e49de9c60c4c926",
-                "sha256:8abb2f1d86890a2dfb989f9a77cfcfd3e47c2a354b01111771326f8aa26e0254"
-            ],
-            "markers": "python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3'",
-            "version": "==1.16.0"
-        },
         "soupsieve": {
             "hashes": [
                 "sha256:e2e68417777af359ec65daac1057404a3c8a5455bb8abc36f1a9866ab1a51abb",
@@ -572,10 +565,6 @@
             ],
             "markers": "python_version >= '3.8'",
             "version": "==2.6"
-        },
-        "tconnectsync": {
-            "markers": "python_version >= '3.7'",
-            "path": "."
         },
         "typer": {
             "hashes": [
