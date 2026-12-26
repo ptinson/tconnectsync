@@ -14,7 +14,7 @@ lxml = "*"
 python-dotenv = "==0.21.1"
 requests-mock = "*"
 pysocks = "*"
-urllib3 = "==1.26.6"
+urllib3 = "==2.8.0"
 requests = {extras = ["socks"], version = "==2.31.0"}
 requests-oidc = "*"
 PyJWT = "==2.8.0"
